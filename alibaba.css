@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('adeel.png'); 
+    background-size: cover;
+    background-position: center; 
+}
+
+
+.cart-container {
+    max-width: 800px;
+    margin-left: 10px;
+    margin-top: 100px;
+    padding: 20px;
+    border: 1px solid rgb(224, 101, 0) 53);
+    border-radius: 5px;
+    background-color: rgb(255, 196, 0);
+}
+
+.cart-items {
+    border-bottom: 1px solid #000000;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+.cart-item {
+    display: flex;
+    margin-bottom: 15px;
+}
+
+.cart-item img {
+    width: 100px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.item-details {
+    flex: 1;
+}
+
+.item-details h3 {
+    margin-top: 0;
+}
+
+.remove-item {
+    background-color: #ff0000;
+    color: #000000;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.cart-total {
+    text-align: right;
+}
+
+.checkout-btn {
+    background-color: rgb(178, 174, 174);
+    color: #000000;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.continue-shopping {
+    text-decoration: none;
+    color: #000000;
+}

@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: url(955.webp); /*Adding background image*/
+    background-size:cover;
+    font-family: sans-serif;  /* adding Font style */
+}
+/*adding style for the login box*/
+.loginbox {
+    width: 320px;  /*box width*/
+    height: 400px; /*box height*/
+    background: rgba(0, 0, 0, 0.7); /*background color for box*/
+    color: #fff;  /*text color*/
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    box-sizing: border-box;
+    padding: 50px 30px;
+    border-radius: 10px;   /*setting rounded corner for box*/
+}
+.avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;   /*setting rounded corner around the avatar */
+    position: absolute;
+    top: -50px;
+    left: calc(50% - 50px);
+}
+
+h1 {
+    margin: 0;
+    padding: 0 0 20px;
+    text-align: center;
+    font-size: 28px;
+}
+/*styling for elements in the login box*/
+.loginbox p {
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+}
+/* for styling input fields*/
+.loginbox input[type="text"],
+.loginbox input[type="password"] {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.3);
+    color: #fff;
+    font-size: 16px;
+}
+/*styling submit button*/
+.loginbox input[type="submit"] {
+    border: none;
+    outline: none;
+    height: 40px;
+    background: #fb2525;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.loginbox input[type="submit"]:hover {
+    background: #ffc107; /*settting background hover color*/
+    color: #000;
+}
+
+.loginbox a {
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 20px;
+    color: #fff;
+    display: block;
+    text-align: center;
+}
+
+.loginbox a:hover {
+    color: #ffc107;
+}

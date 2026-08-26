@@ -1,0 +1,241 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(9, 222, 9);
+}
+
+
+.navbar {
+    text-align: right;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.nav {
+    flex: 1;
+    text-align: right;
+}
+
+.nav ul {
+    display: inline-block;
+    list-style-type: none;
+}
+
+.nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+    text-decoration: none;
+    color: rgb(191, 176, 176);
+}
+
+.container {
+    max-width: 1400px;
+    margin: auto;
+    padding-left: 2px;
+    padding-right: 2px;
+}
+
+
+
+
+.categories {
+    margin-top: 70px;
+    display: flex;
+    justify-content: space-between; 
+}
+
+.col1,
+.col2,
+.col3 {
+    font-size: xx-large;
+   text-align: center;
+    border-radius: 20px;
+    flex-basis: 30%; /* Each column takes up 30% of the available space */
+    max-width: 30%; /* Added max-width to ensure each column won't exceed 30% */
+    margin-bottom: 30px;
+    /* Background color for each column */
+    background-color: #f2f2f2; /* Example background color */
+    /* You can use any color code or specify a background image */
+}
+
+.col1 img,
+.col2 img,
+.col3 img {
+    margin-left: 25px;
+    align-items: center;
+    width: 90%; /* Makes sure the images fill their respective columns */
+    display: block;
+    border-radius: 20px; /* Optional: Adds a border radius to the images */
+}
+
+.categories1 {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between; 
+}
+
+.col4,
+.col5,
+.col6 {
+    font-size: xx-large;
+   text-align: center;
+    border-radius: 20px;
+    flex-basis: 30%; /* Each column takes up 30% of the available space */
+    max-width: 30%; /* Added max-width to ensure each column won't exceed 30% */
+    margin-bottom: 30px;
+    background-color: #f2f2f2; /* Example background color */
+}
+
+.col4 img,
+.col5 img,
+.col6 img {
+    margin-left: 25px;
+    align-items: center;
+    width: 90%; 
+    display: block;
+    border-radius: 20px;
+}
+
+
+.categories3 {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between; 
+}
+
+.col1,
+.col2,
+.col3 {
+    font-size: xx-large;
+   text-align: center;
+    border-radius: 20px;
+    flex-basis: 30%; /* Each column takes up 30% of the available space */
+    max-width: 30%; /* Added max-width to ensure each column won't exceed 30% */
+    margin-bottom: 30px;
+    /* Background color for each column */
+    background-color: #f2f2f2; /* Example background color */
+    /* You can use any color code or specify a background image */
+}
+
+.col1 img,
+.col2 img,
+.col3 img {
+    margin-left: 25px;
+    align-items: center;
+    width: 90%; /* Makes sure the images fill their respective columns */
+    display: block;
+    border-radius: 20px; /* Optional: Adds a border radius to the images */
+}
+
+.categories4 {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between; 
+}
+
+.col4,
+.col5,
+.col6 {
+    font-size: xx-large;
+   text-align: center;
+    border-radius: 20px;
+    flex-basis: 30%; /* Each column takes up 30% of the available space */
+    max-width: 30%; /* Added max-width to ensure each column won't exceed 30% */
+    margin-bottom: 30px;
+    background-color: #f2f2f2; /* Example background color */
+}
+
+.col4 img,
+.col5 img,
+.col6 img {
+    margin-left: 25px;
+    align-items: center;
+    width: 90%; 
+    display: block;
+    border-radius: 20px;
+}
+
+
+
+.categories5 {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between; 
+}
+
+.col1,
+.col2,
+.col3 {
+    font-size: xx-large;
+   text-align: center;
+    border-radius: 20px;
+    flex-basis: 30%; /* Each column takes up 30% of the available space */
+    max-width: 30%; /* Added max-width to ensure each column won't exceed 30% */
+    margin-bottom: 30px;
+    /* Background color for each column */
+    background-color: #f2f2f2; /* Example background color */
+    /* You can use any color code or specify a background image */
+}
+
+.col1 img,
+.col2 img,
+.col3 img {
+    margin-left: 25px;
+    align-items: center;
+    width: 90%; /* Makes sure the images fill their respective columns */
+    display: block;
+    border-radius: 20px; /* Optional: Adds a border radius to the images */
+}
+
+.categories6 {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between; 
+}
+
+.col4,
+.col5,
+.col6 {
+    font-size: xx-large;
+   text-align: center;
+    border-radius: 20px;
+    flex-basis: 30%; /* Each column takes up 30% of the available space */
+    max-width: 30%; /* Added max-width to ensure each column won't exceed 30% */
+    margin-bottom: 30px;
+    background-color: #f2f2f2; /* Example background color */
+}
+
+.col4 img,
+.col5 img,
+.col6 img {
+    margin-left: 25px;
+    align-items: center;
+    width: 90%; 
+    display: block;
+    border-radius: 20px;
+}
+
+button.a {
+    width: 100px;
+    height: auto;
+    letter-spacing: 0.2em;
+    box-shadow:0 0 35px var(--clr);
+
+}
+
+
+button.a:hover {
+    background-color: blanchedalmond;
+
+    letter-spacing: 0.2em;
+    box-shadow:0 0 35px var(--clr);
+
+}

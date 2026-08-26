@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: url(955.webp); /*setting background image*/
+    background-size: cover;
+    font-family: sans-serif; /*adding font style*/
+}
+/* styling for create an account box*/
+.account-box {
+    width: 360px;  /*width of the box*/
+    height: 860px;  /*height of the box*/
+    background: rgba(0, 0, 0, 0.7);/*background color for box*/
+    color: #fff;/*text color*/
+    top: 60%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    box-sizing: border-box;
+    padding: 50px 30px;
+    border-radius: 10px; /*Setting rounded corner around box*/
+}
+h1{
+    margin: 0;
+    padding: 0 0 20px;
+    text-align: center;
+    font-size: 28px;
+}
+/*styling for input fields in the box*/
+.account-box input[type="text"],
+.account-box input[type="password"] {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 2px;
+    background: rgba(255, 255, 255, 0.3);
+    color: #fff;
+    font-size: 16px;
+}
+
+.account-box input[type="email"],
+.account-box input[type="password"] {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.3);
+    color: #fff;
+    font-size: 16px;
+}
+/*styling for submit button*/
+.account-box input[type="button"] {
+    border: none;
+    outline: none;
+    height: 40px;
+    background: #fb2525;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+/*styling hover for submit button*/
+.account-box input[type="button"]:hover {
+    background: #ffc107;/*background hover color*/
+    color: #000;
+}

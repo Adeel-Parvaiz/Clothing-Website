@@ -1,0 +1,70 @@
+body{
+    font-family:Arial, Helvetica, sans-serif ;
+    background:url('233.webp'); /*background image*/
+    background-size: cover;
+}
+/*add style for navigation*/
+nav{
+    box-sizing:border-box ; /*add boarder*/
+    border: 2px solid rgb(255, 47, 165); /*color for border*/
+    background-color: #fff; /*text color*/
+    position: fixed;
+    display: flex;
+    top: 0;
+    left: 0;
+    width: 100%;
+    align-items: center;
+}
+nav h2{
+    margin-left: 10px;
+    cursor: pointer;
+    color: black;
+}
+nav h2 span{
+    font-style: italic;
+    color: rgb(255, 47, 165);
+}
+nav ul{
+    flex:1 ;
+    text-align: center;
+}
+nav ul li{
+    display: inline-block;
+    margin: 10px 20px;
+    padding: 4px;
+}
+nav ul li a{
+    text-decoration:none;
+    color: black;
+}
+nav ul li a:hover{
+    padding: 12px;
+    background-color:  rgb(255, 47, 165);
+    transition: 1s;
+}
+/*styling for content section*/
+    .content h1{
+        position: absolute;
+        margin-top: 17%;
+        margin-left: 5%;
+        color: #fff;
+        font-size: 50px;
+    }
+    .content span{
+        color: #000;
+    }
+    /*styling for shop*/
+    .shop{
+        position: absolute;
+        margin-left: 12%;
+        margin-top: 26%;
+        font-size: 25px;
+    }
+    .shop a{
+        text-decoration: none;
+        color: #fff;
+        background-color: rgb(255, 47, 165);
+        padding: 10px;
+        border: 2px solid #fff;
+    }
+

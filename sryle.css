@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* body style */
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color:#fff;/*  background color */
+    margin: 0;
+    padding: 0;
+}
+/*styling for the navigation bar*/
+.navbar {
+    /*align text*/
+    text-align: right;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+/*styling for the navigation*/
+.nav {
+    flex: 1; /*to fill provided space*/
+    text-align: right; /*align text*/
+}
+
+.nav ul {
+    display: inline-block;
+    flex: 1;
+    text-align: center;
+    list-style-type: none;
+}
+/*styling for elements in the ul*/
+.nav ul li {
+    display: inline-block;
+    margin-right: 10px 20px;
+    text-decoration: none;
+    padding:4px;
+}
+.nav ul li a{
+    text-decoration: none;
+    color: #333; /*adjusting text color*/
+}
+.nav ul li a:hover{
+    padding: 12px;
+    background-color: rgb(255,47,165); /*adding background color*/
+    transition: 1s;
+}
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px; /* padding for content */
+}
+h1, h2 {
+    font-family: 'Poppins', sans-serif; 
+    color: #333; 
+    text-align: center; 
+    margin-bottom: 20px; 
+    text-transform: uppercase; 
+}
+h1 {
+    font-size: 36px; 
+}
+
+h2 {
+    font-size: 28px;
+}
+
+/* Product Grid Styles */
+.categories,
+.categories1,
+.categories3,
+.categories4,
+.categories5,
+.categories6 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 40px; /*adjusting spacing*/
+}
+
+/* setting column styles */
+.col1,
+.col2,
+.col3,
+.col4,
+.col5,
+.col6 {
+    flex-basis: calc(33.33% - 20px); /* Adjust column width */
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: #f2f2f2;
+    text-align: center;
+    overflow: hidden; 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Add a box shadow*/
+}
+
+/*setting image Styles */
+.col1 img,
+.col2 img,
+.col3 img,
+.col4 img,
+.col5 img,
+.col6 img {
+    width: 100%; /* setting image width */
+    border-radius: 10px; /* Addings border radius to images */
+}
+
+
+/* Title Styles */
+h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    color: #333;
+}
